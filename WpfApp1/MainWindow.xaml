@@ -1,0 +1,68 @@
+﻿<Window x:Class="UVVkedin.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="UVVkedin" Height="350" Width="500">
+
+    <Grid Margin="10">
+        <StackPanel>
+
+            <!-- Campo Apelido -->
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <Label Content="Apelido:" Width="70"/>
+                <TextBox x:Name="txtApelido" Width="200"/>
+            </StackPanel>
+
+            <!-- Campo Telefone -->
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <Label Content="Telefone:" Width="70"/>
+                <TextBox x:Name="txtTelefone" Width="200"/>
+            </StackPanel>
+
+            <!-- Campo Email -->
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <Label Content="Email:" Width="70"/>
+                <TextBox x:Name="txtEmail" Width="200"/>
+            </StackPanel>
+
+            <!-- Botões com Ícones -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+
+                <!-- Botão Cadastrar -->
+                <Button x:Name="btnCadastrar" Click="btnCadastrar_Click" Margin="5">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Source="Images/add.png" Width="20" Height="20"/>
+                        <TextBlock Text="Cadastrar" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </Button>
+
+                <!-- Botão Buscar -->
+                <Button x:Name="btnBuscar" Click="btnBuscar_Click" Margin="5">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Source="Images/search.png" Width="20" Height="20"/>
+                        <TextBlock Text="Buscar" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </Button>
+
+                <!-- Botão Remover -->
+                <Button x:Name="btnRemover" Click="btnRemover_Click" Margin="5">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Source="Images/delete.png" Width="20" Height="20"/>
+                        <TextBlock Text="Remover" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </Button>
+
+                <!-- Botão Listar -->
+                <Button x:Name="btnListar" Click="btnListar_Click" Margin="5">
+                    <StackPanel Orientation="Horizontal">
+                        <Image Source="Images/list.png" Width="20" Height="20"/>
+                        <TextBlock Text="Listar Todos" Margin="5,0,0,0"/>
+                    </StackPanel>
+                </Button>
+
+            </StackPanel>
+
+            <!-- Lista de Amigos -->
+            <ListBox x:Name="listBoxAmigos" Height="150" Margin="5"/>
+        </StackPanel>
+    </Grid>
+</Window>
